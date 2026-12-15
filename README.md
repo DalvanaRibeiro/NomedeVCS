@@ -40,3 +40,22 @@ Tenho interesse em tecnologia, programação e inovação.
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
+---
+
+##  👩‍💻 Conhecimentos em Desenvolvimento
+
+- Lógica de Programação
+- Planejar e administrar banco de dados
+- Desenvolver código orientado a objetos
+- Desenvolver e organizar interface gráfica para aplicações
+desktop
+- Programar aplicativos computacionais com integração de
+banco de dados para desktop.
+- Gerenciar a configuração e versionamento de Software
+- Executartestes e realizar melhorias em aplicativos
+computacionais Desktop
+- FrontEnd
+- BackEnd
+- Desenvolver e organizarinterface gráfica para
+dispositivos móveis
+
